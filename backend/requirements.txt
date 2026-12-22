@@ -5,7 +5,7 @@ python-multipart==0.0.32
 itsdangerous==2.2.0
 
 python-socketio==5.16.2
-orjson==3.11.9
+orjson==3.13.0
 cryptography==48.0.1
 pyotp==2.9.0
 qrcode==8.2
@@ -60,7 +60,7 @@ chromadb==1.5.9
 weaviate-client==4.20.3
 opensearch-py==3.2.0
 
-transformers==5.5.4
+transformers==5.25.0
 sentence-transformers==5.5.1
 accelerate==1.13.0
 pyarrow==20.0.0 # fix: pin pyarrow version to 20 for rpi compatibility #15897
@@ -135,7 +135,7 @@ colbert-ai==0.2.22
 ldap3==2.9.1
 
 ## Trace
-opentelemetry-api==1.42.1
+opentelemetry-api==1.45.2
 opentelemetry-sdk==1.42.1
 opentelemetry-exporter-otlp==1.42.1
 opentelemetry-instrumentation==0.63b1
